@@ -9,9 +9,8 @@
 | 1 | Input & Variables (`day1.py`) | _ min | Done | Pushed to GitHub |
 | 2 | Conditionals & Logic | 4 min | Done | Tested 18 and 17 |
 | 3 | Loops & Lists | 5 min | Done | Used enumerate() |
-| 4 | Debugging a Broken Snippet | _ min | Pending | |
-| 5 | Opportunity Check (GWC 8.0 & Amazon WoW) | _ min | Pending | |
-
+| 4 | Debugging a Broken Script (`diag4_debug.py`) | 10 min | Done | Fixed missing `:` and added `int()` around `input()` |
+| 5 | Opportunity Check | — | Pending | To do in next session |
 ## Reflections
 - What felt easiest:
 - What felt confusing:
